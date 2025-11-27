@@ -1,0 +1,12 @@
+[package]
+name = "collab-gif/charmutils"
+version = "0.1.1"
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+include = ["default.project.json", "src"]
+exclude = []
+
+
+[dependencies]
+Charm = "littensy/charm@0.10.0"
+Vide = "centau/vide@0.3.1"
